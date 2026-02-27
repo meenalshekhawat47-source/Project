@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <h2>Dashboard</h2>
+  <button class="btn" onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+  <h2 id="welcomeMsg"></h2>
+
+  <div class="dashboard-grid">
+    <div class="card" onclick="location.href='stack.html'">Stack</div>
+    <div class="card" onclick="location.href='queue.html'">Queue</div>
+    <div class="card" onclick="location.href='linkedlist.html'">Linked List</div>
+    <div class="card" onclick="location.href='tree.html'">Tree</div>
+    <div class="card" onclick="location.href='studyvault.html'">Study Vault</div>
+    <div class="card" onclick="location.href='feedback.html'">Feedback</div>
+    <div class="card" onclick="location.href='admin-login.html'">Admin Panel</div>
+  </div>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

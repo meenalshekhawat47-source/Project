@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stack Visualization</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <h2>Stack</h2>
+  <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<div class="container">
+  <input type="text" id="stackInput" placeholder="Enter value">
+  <button class="btn" onclick="push()">Push</button>
+  <button class="btn" onclick="pop()">Pop</button>
+
+  <div id="stackContainer" class="stack-container" style="flex-direction:column-reverse;"></div>
+</div>
+
+<script src="js/stack.js"></script>
+</body>
+</html>

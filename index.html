@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DSA in Motion – Interactive Data Structure Visualization</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* ===== HOME PAGE SPECIFIC POLISH ===== */
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        nav .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .primary-btn:hover {
+            background: #2563eb;
+        }
+
+        .secondary-btn {
+            background: white;
+            color: #1e293b;
+        }
+
+        .secondary-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .cards-section {
+            padding: 50px 40px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.3);
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+    <div class="logo">DSA in Motion</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stack.html">Data Structures</a></li>
+        <li><a href="studyvault.html">Study Vault</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+    <h1>Visualize Data Structures in Motion</h1>
+    <p>
+        An Interactive Platform to Learn and Understand Stack, Queue,
+        Linked List, and Tree with Real-Time Animations and Hands-On Operations.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="register.html">
+            <button class="btn primary-btn">Get Started</button>
+        </a>
+
+        <a href="login.html">
+            <button class="btn secondary-btn">Login</button>
+        </a>
+    </div>
+</section>
+
+<!-- ================= DATA STRUCTURE CARDS ================= -->
+
+<section class="cards-section">
+    <div class="cards-grid">
+
+        <a href="stack.html" class="card">
+            <h3>Stack</h3>
+            <p>Learn LIFO operations with push & pop animations.</p>
+        </a>
+
+        <a href="queue.html" class="card">
+            <h3>Queue</h3>
+            <p>Understand FIFO behavior with enqueue & dequeue.</p>
+        </a>
+
+        <a href="linkedlist.html" class="card">
+            <h3>Linked List</h3>
+            <p>Visualize node insertion, deletion & traversal.</p>
+        </a>
+
+        <a href="tree.html" class="card">
+            <h3>Binary Tree</h3>
+            <p>Insert nodes and observe traversal dynamically.</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+    © 2026 DSA in Motion | Final Year Project
+</footer>
+
+</body>
+</html>
